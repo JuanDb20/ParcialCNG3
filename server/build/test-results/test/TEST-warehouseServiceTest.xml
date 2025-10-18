@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="warehouseServiceTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2025-10-17T19:53:21" hostname="MacBook-Pro-de-Santiago.local" time="0.185">
+  <properties/>
+  <testcase name="A_testAddSupply" classname="warehouseServiceTest" time="0.032"/>
+  <testcase name="B_testIncreaseSupply" classname="warehouseServiceTest" time="0.004"/>
+  <testcase name="C_testDecreaseSupply" classname="warehouseServiceTest" time="0.004"/>
+  <testcase name="D_testDecreasePocketFailed" classname="warehouseServiceTest" time="0.002"/>
+  <testcase name="E_testGetWarehouse" classname="warehouseServiceTest" time="0.003"/>
+  <testcase name="F_testConcurrence" classname="warehouseServiceTest" time="0.139"/>
+  <system-out><![CDATA[Starting test...
+Initializing database...
+warehouseServiceTest$Response@aba625
+Released semaphore in increaseSupply
+warehouseServiceTest$Response@782859e
+warehouseServiceTest$Response@23f5b5dc
+warehouseServiceTest$Response@34bde49d
+warehouseServiceTest$Response@1b1cfb87
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Released semaphore in increaseSupply
+Total time for 100 requests: 125 ms
+warehouseServiceTest$Response@7bbc8656
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

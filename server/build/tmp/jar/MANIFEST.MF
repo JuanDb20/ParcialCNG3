@@ -1,0 +1,7 @@
+Manifest-Version: 1.0
+Main-Class: Server
+Class-Path: /Users/santo/Documents/Compu/pocket-manager/libs/gson-2.13.2
+ .jar:/Users/santo/Documents/Compu/pocket-manager/libs/junit-4.13.2.jar:
+ /Users/santo/Documents/Compu/pocket-manager/libs/h2-2.4.240.jar:/Users/
+ santo/Documents/Compu/pocket-manager/libs/hamcrest-3.0.jar
+
